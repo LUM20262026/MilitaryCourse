@@ -32,6 +32,7 @@ header p{font-size:12px;text-align:center;margin:4px 0 8px;color:var(--hdr_sub)}
 .page-head h2{margin:0;font-size:20px;color:var(--head_bar)}
 .page-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
 .scroll{flex:1;overflow-y:auto;padding:12px;background:var(--card);scroll-behavior:smooth}
+.scroll>*{flex:0 0 auto}
 .page.active .scroll{animation:fadeUp .3s ease-out both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .college{border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:10px;
@@ -118,9 +119,7 @@ td.name{text-align:right;padding-right:10px}
  .serial b{font-size:23px}
  .serial span{font-size:10px}
 }
-@media(min-width:980px){
- #page-home .scroll>*,#page-instructions .scroll>*,#page-list .scroll>*{max-width:980px;margin-left:auto;margin-right:auto}
-}
+
 @media(prefers-reduced-motion:reduce){
  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
@@ -289,6 +288,141 @@ header p{margin:6px 0 0}
 #page-home .cta-go{padding:11px 15px;font-size:13px}
 .listbar{justify-content:center}
 
+
+/* ================= تجاوب حقيقي: تابلت ولابتوب وشاشات كبيرة ================= */
+@media(min-width:768px) and (max-width:1023px){
+ header{height:112px;padding:12px 18px}
+ header h1{font-size:22px}
+ header p{font-size:12.5px;margin-top:5px}
+ #app{height:calc(100% - 112px)}
+ #page-home .scroll{max-width:720px;width:100%;margin:0 auto;padding:18px;gap:16px;
+  background:transparent;justify-content:center}
+ #page-home .searchcard{padding:18px}
+ #page-home .sc-h b{font-size:20px}
+ #page-home .sc-h small{font-size:13px}
+ #page-home .sc-row input{padding:17px 12px;font-size:18px}
+ #page-home .sc-row button{padding:0 26px;font-size:16px}
+ #page-home .cta{padding:24px 18px}
+ #page-home .cta-body b{font-size:19.5px}
+ #page-home .cta-body small{font-size:13px}
+ #page-home .fact{padding:16px;min-height:112px}
+ #page-home .fact .fi{width:42px;height:42px;border-radius:13px}
+ #page-home .fact b{font-size:19px}
+ #page-home .fact small{font-size:12.5px}
+ #page-instructions .scroll{padding:16px 18px}
+ #page-instructions .scroll>*{max-width:700px;width:100%;margin-left:auto;margin-right:auto}
+ #page-instructions .note p{font-size:15px}
+ #page-instructions .rule{font-size:15px}
+ #page-list .scroll{padding:14px 18px 20px}
+ #page-list table{font-size:15px}
+ #page-list th,#page-list td{padding:12px 8px}
+ #page-list td.name{font-size:15.5px}
+}
+
+@media(min-width:1024px){
+ header{height:128px;padding:16px 28px}
+ header h1{font-size:26px}
+ header p{font-size:13.5px;margin-top:7px}
+ #app{height:calc(100% - 128px)}
+ .page-head{padding:16px 28px}
+ .page-head h2{font-size:24px}
+ .page-head p{font-size:14.5px}
+
+ #page-home .scroll{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);
+  grid-template-areas:"search facts" "cta facts";gap:18px 22px;
+  max-width:1100px;width:100%;margin:0 auto;padding:26px 24px;align-items:stretch;align-content:center;
+  background:transparent}
+ #page-home .searchcard{grid-area:search;padding:22px}
+ #page-home .sc-h{margin-bottom:14px}
+ #page-home .sc-h b{font-size:23px}
+ #page-home .sc-h small{font-size:14px}
+ #page-home .sc-row{gap:12px}
+ #page-home .sc-row input{padding:20px 14px;font-size:20px}
+ #page-home .sc-row button{padding:0 30px;font-size:17px}
+ #page-home .cta{grid-area:cta;padding:26px 22px;gap:16px}
+ #page-home .cta-ico{width:62px;height:62px;border-radius:18px}
+ #page-home .cta-body b{font-size:22px}
+ #page-home .cta-body small{font-size:14.5px;line-height:1.6}
+ #page-home .cta-go{padding:12px 18px;font-size:14.5px}
+ #page-home .facts{grid-area:facts;grid-template-rows:1fr 1fr;gap:14px}
+ #page-home .fact{padding:22px;gap:12px;min-height:0;justify-content:center;align-items:flex-start;text-align:right}
+ #page-home .fact .fi{width:52px;height:52px;border-radius:16px}
+ #page-home .fact .fi svg{width:26px;height:26px}
+ #page-home .fact small{font-size:14px}
+ #page-home .fact b{font-size:23px}
+
+ #page-instructions .scroll{padding:22px 24px}
+ #page-instructions .scroll>*{max-width:880px;width:100%;margin-left:auto;margin-right:auto}
+ #page-instructions .note p{font-size:16px;line-height:1.9}
+ #page-instructions .rule{font-size:16px;padding:12px 0}
+ #page-instructions .rule i{flex:0 0 30px;height:30px;font-size:13px}
+ #page-instructions .band{font-size:17px;padding:16px}
+ #page-instructions .foot{font-size:14px}
+ #page-instructions .back{font-size:15px;padding:12px 20px}
+
+ #page-list .scroll{padding:18px 24px 24px}
+ #page-list .hero{max-width:1100px;margin:0 auto 16px;padding:20px 22px}
+ #page-list .hero h3{font-size:26px}
+ #page-list .hero .who small{font-size:14px}
+ #page-list .serial{min-width:120px;padding:12px 20px}
+ #page-list .serial b{font-size:38px}
+ #page-list .serial span{font-size:13px}
+ #page-list .hero .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:15.5px}
+ #page-list .hero .grid .cell{padding:12px 14px}
+ #page-list .meta{max-width:1100px;margin:0 auto 14px;gap:14px;font-size:15.5px}
+ #page-list .listbar{max-width:1100px;margin:0 auto 14px;font-size:15px}
+ #page-list .back{font-size:15px;padding:12px 20px;margin:0 auto 14px;display:block;width:fit-content}
+ #page-list table{font-size:16px}
+ #page-list th,#page-list td{padding:14px 10px}
+ #page-list td.name{font-size:17px;padding-right:14px}
+ #page-list .sbadge{font-size:16px;min-width:60px;padding:7px 12px}
+ #page-list thead th:nth-child(1),#page-list td:nth-child(1){width:120px}
+ #page-list thead th:nth-child(2),#page-list td:nth-child(2){width:160px}
+ #page-list thead th:nth-child(4),#page-list td:nth-child(4){width:120px}
+ #page-list .pick{font-size:16px;padding:14px 16px}
+ #page-list .pick small{font-size:14px}
+ #page-list .morehint{font-size:14px}
+ #page-list .notfound{font-size:17px}
+}
+
+@media(min-width:1600px){
+ #page-home .scroll{max-width:1220px}
+ #page-home .sc-h b{font-size:25px}
+ #page-home .cta-body b{font-size:24px}
+ #page-home .cta-body small{font-size:15.5px}
+ #page-home .fact b{font-size:26px}
+ #page-home .fact small{font-size:15px}
+ #page-home .fact .fi{width:58px;height:58px}
+ #page-list .hero,#page-list .meta,#page-list .listbar{max-width:1220px}
+ #page-list table{font-size:17px}
+ #page-list td.name{font-size:18px}
+}
+
+
+
+
+@media(max-width:380px){
+ #page-home .cta{padding:20px 14px;gap:10px}
+ #page-home .cta-ico{width:44px;height:44px;border-radius:13px}
+ #page-home .cta-ico svg{width:19px;height:19px}
+ #page-home .cta-body b{font-size:16px}
+ #page-home .cta-body small{font-size:11.5px;line-height:1.55}
+ #page-home .cta-go{padding:8px 10px;font-size:11.5px}
+ #page-home .sc-h b{font-size:17px}
+ #page-home .sc-row input{padding:14px 10px;font-size:15px}
+ #page-home .sc-row button{padding:0 16px;font-size:14px}
+ #page-home .fact b{font-size:15px}
+ #page-home .fact{padding:12px}
+}
+
+.head-back{display:none}
+@media(min-width:1024px){
+ #page-list .page-head{position:relative}
+ #page-list .head-back{display:inline-flex;align-items:center;position:absolute;left:28px;top:50%;
+  transform:translateY(-50%);font-size:14px;padding:10px 18px}
+ #page-list .scroll>.back{display:none}
+ #page-list .scroll{padding-top:20px}
+}
 </style>
 </head>
 <body>
@@ -356,6 +490,7 @@ header p{margin:6px 0 0}
 
   <section class="page" id="page-list">
     <div class="page-head">
+      <button class="btn back head-back" onclick="showPage('home')">↩ رجوع</button>
       <h2 id="listTitle"></h2>
       <p id="listSub"></p>
     </div>
@@ -370,6 +505,7 @@ header p{margin:6px 0 0}
       </table>
     </div>
   </section>
+
 
 </div>
 <script>
