@@ -289,6 +289,124 @@ header p{margin:6px 0 0}
 .listbar{justify-content:center}
 
 
+/* ================= وضع «زي الكشف الأصلي» ================= */
+.modebtn{display:block;width:100%;margin-top:10px;padding:12px;border:1.5px dashed var(--accent);
+ background:transparent;color:var(--hdr);font-family:inherit;font-size:13.5px;font-weight:800;
+ border-radius:var(--btn_r);cursor:pointer}
+.modebtn:active{transform:scale(.99)}
+.hero-book{margin-top:10px;width:100%;font-size:13px;padding:10px}
+.book-head{background:var(--card);border-bottom:3px solid var(--head_bar);padding:10px 12px;
+ display:flex;flex-direction:column;gap:8px;flex-shrink:0}
+.bh-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bh-row .back{margin:0}
+.bh-search{display:flex;gap:6px;flex:1 1 150px;min-width:0}
+.bh-search input{flex:1;min-width:0;padding:9px 10px;border:1.5px solid var(--line);border-radius:var(--btn_r);
+ background:var(--soft);color:var(--ink);font-family:inherit;font-size:13.5px;text-align:center;direction:ltr}
+.bh-search input::placeholder{font-size:12.5px;direction:rtl;color:var(--muted)}
+.bh-search .btn{padding:9px 14px;font-size:13px}
+.bh-nav{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
+.bh-nav .btn{padding:8px 12px;font-size:12.5px}
+.bh-nav .btn[disabled]{opacity:.45}
+#bPos{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bh-hint{font-size:12.5px;color:var(--hdr);display:flex;align-items:center;gap:8px;flex-wrap:wrap;line-height:1.7}
+.bh-hint:empty{display:none}
+.mini{background:var(--soft);border:1px solid var(--line);color:var(--hdr);font-family:inherit;font-size:12px;
+ padding:4px 9px;border-radius:var(--btn_r);cursor:pointer}
+#bookScroll{background:#eee3d6;padding:10px}
+.sheet{background:#fff;max-width:920px;margin:0 auto;border:1px solid #e3d4c1;border-radius:5px;
+ box-shadow:0 12px 30px rgba(93,21,38,.14);padding:16px 12px}
+.sh-head{text-align:center;border-bottom:2px solid var(--hdr);padding-bottom:8px;margin-bottom:9px}
+.sh-title{font-size:15.5px;font-weight:900;color:var(--hdr);line-height:1.45}
+.sh-meta{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.7}
+.sh-tbl{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}
+.sh-tbl th{background:var(--soft);color:var(--hdr);border:1px solid #e6d6c4;padding:6px 3px;
+ font-size:11.5px;font-weight:800}
+.sh-tbl td{border:1px solid #f0e2d2;padding:5px 3px;text-align:center;word-break:break-word}
+.sh-tbl td.sr{font-weight:800;color:var(--hdr);font-variant-numeric:tabular-nums;width:58px}
+.sh-tbl th:nth-child(2),.sh-tbl td:nth-child(2){width:78px}
+.sh-tbl th:nth-child(4),.sh-tbl td:nth-child(4){width:56px}
+.sh-tbl td.nm{text-align:right;font-weight:700;font-size:12px}
+.sh-tbl tr.bhit td{background:var(--hl)!important}
+.sh-tbl tr.bhit td.sr{background:var(--accent)!important;color:#fff}
+.sh-foot{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:var(--muted);
+ margin-top:9px;border-top:1px solid #f0e2d2;padding-top:6px;flex-wrap:wrap}
+.cover{text-align:center}
+.cv-uni{font-size:11.5px;color:var(--muted);letter-spacing:2px}
+.cover h2{font-size:17px;color:var(--hdr);margin:10px 0 6px;line-height:1.55}
+.cv-sub{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.85}
+.cv-list{display:flex;flex-direction:column;gap:7px;text-align:right}
+.cv-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);
+ border-right:4px solid var(--hdr);border-radius:4px;padding:9px 11px;font-family:inherit;font-size:12.5px;
+ color:var(--ink);cursor:pointer;text-align:right}
+.cv-nm{flex:1 1 100%;font-weight:800;color:var(--hdr);font-size:13px}
+.cv-g,.cv-h{font-size:11.5px;color:var(--muted)}
+.cv-c{font-size:11.5px;color:var(--hdr);background:var(--soft);border-radius:999px;padding:2px 8px;
+ margin-inline-start:auto}
+.cv-note{margin-top:14px;font-size:11.5px;color:var(--muted);line-height:1.9}
+.sheet-in.info .note{margin-bottom:10px}
+.sheet-in.info .rule{font-size:13px}
+.sheet-in.info .band{font-size:13.5px;padding:10px}
+.sheet-in.info .foot{font-size:11.5px}
+
+@media(min-width:768px) and (max-width:1023px){
+ #page-book .book-head{padding:12px 16px}
+ .sheet{padding:24px 20px}
+ .sh-title{font-size:18px}
+ .sh-meta{font-size:12px}
+ .sh-tbl{font-size:13.5px}
+ .sh-tbl th,.sh-tbl td{padding:8px 6px}
+ .sh-tbl td.nm{font-size:14px}
+ .sh-tbl td.sr{width:76px}
+ .sh-tbl th:nth-child(2),.sh-tbl td:nth-child(2){width:100px}
+ .sh-tbl th:nth-child(4),.sh-tbl td:nth-child(4){width:76px}
+ .cover h2{font-size:21px}
+ .cv-nm{flex:0 1 auto;font-size:14px}
+ .cv-row{font-size:13px;padding:11px 13px}
+ .cv-g,.cv-h,.cv-c{font-size:12.5px}
+ .sheet-in.info .rule{font-size:14.5px}
+ .sheet-in.info .note p{font-size:14.5px}
+}
+
+@media(min-width:1024px){
+ #page-book .book-head{padding:14px 24px;gap:10px}
+ .bh-row{gap:12px;flex-wrap:nowrap}
+ .bh-search{flex:0 1 380px}
+ .bh-search input{padding:11px 12px;font-size:15px}
+ .bh-search .btn{padding:11px 18px;font-size:14px}
+ .bh-nav .btn{padding:10px 16px;font-size:14px}
+ #bPos{font-size:13.5px}
+ .bh-hint{font-size:13.5px}
+ .mini{font-size:13px;padding:5px 11px}
+ #bookScroll{padding:22px}
+ .sheet{padding:34px 40px;min-height:calc(100% - 8px)}
+ .sh-head{padding-bottom:12px;margin-bottom:14px}
+ .sh-title{font-size:22px}
+ .sh-meta{font-size:13px;margin-top:6px}
+ .sh-tbl{font-size:15px}
+ .sh-tbl th{font-size:14px;padding:10px 8px}
+ .sh-tbl td{padding:9px 8px}
+ .sh-tbl td.nm{font-size:15.5px;padding-right:12px}
+ .sh-tbl td.sr{width:110px}
+ .sh-tbl th:nth-child(2),.sh-tbl td:nth-child(2){width:150px}
+ .sh-tbl th:nth-child(4),.sh-tbl td:nth-child(4){width:110px}
+ .sh-foot{font-size:12px;margin-top:14px}
+ .cover h2{font-size:26px}
+ .cv-uni{font-size:13px}
+ .cv-sub{font-size:14px}
+ .cv-nm{flex:0 1 auto;font-size:15px}
+ .cv-row{font-size:14px;padding:12px 14px}
+ .cv-g,.cv-h{font-size:13px}
+ .cv-c{font-size:13px}
+ .cv-note{font-size:13px}
+ .modebtn{font-size:15px;padding:14px}
+ .hero-book{font-size:14px;padding:12px}
+ .sheet-in.info .rule{font-size:15.5px}
+ .sheet-in.info .note p{font-size:15.5px}
+ .sheet-in.info .band{font-size:16px;padding:14px}
+ .sheet-in.info h3{font-size:19px!important}
+ .sheet-in.info .foot{font-size:13px}
+}
+
 /* ================= تجاوب حقيقي: تابلت ولابتوب وشاشات كبيرة ================= */
 @media(min-width:768px) and (max-width:1023px){
  header{height:112px;padding:12px 18px}
@@ -442,6 +560,7 @@ header p{margin:6px 0 0}
           <input id="code" placeholder="مثال: 26410713" autocomplete="off">
           <button onclick="searchCode()">بحث</button>
         </div>
+        <button class="modebtn" onclick="openBook()">عرض الكشوف  ←</button>
       </div>
 
       <button class="cta" onclick="showPage('instructions')">
@@ -506,6 +625,24 @@ header p{margin:6px 0 0}
     </div>
   </section>
 
+  <section class="page" id="page-book">
+    <div class="book-head">
+      <div class="bh-row">
+        <button class="btn back" onclick="showPage('home')">↩ رجوع</button>
+        <div class="bh-search">
+          <input id="bq" placeholder="كود أو اسم" autocomplete="off">
+          <button class="btn gold" onclick="bookSearch()">بحث</button>
+        </div>
+        <div class="bh-nav">
+          <button class="btn ghost" id="bPrev" onclick="bookStep(-1)">› السابق</button>
+          <span id="bPos">صفحة 1 من 1</span>
+          <button class="btn ghost" id="bNext" onclick="bookStep(1)">التالي ‹</button>
+        </div>
+      </div>
+      <div class="bh-hint" id="bHint"></div>
+    </div>
+    <div class="scroll" id="bookScroll"><div class="sheet" id="bookSheet"></div></div>
+  </section>
 
 </div>
 <script>
@@ -672,7 +809,8 @@ function openList(idx, hitCode){
       '<div class="cell"><small>المدرج</small>' + esc(hit.hall) + '</div>' +
       '<div class="cell"><small>المبنى</small>' + esc(L.building) + '</div>' +
       '<div class="cell"><small>مدة الدورة</small>' + esc(META.from) + ' إلى ' + esc(META.to) + '</div>' +
-      '</div>';
+      '</div>' +
+      '<button class="btn ghost hero-book" onclick="openInBook(\'' + esc(hit.code) + '\')">شوفي مكانها في الكشف الأصلي ←</button>';
     hero.classList.add('show');
     meta.style.display = 'none';
   } else {
@@ -753,10 +891,164 @@ function searchCode(){
   hero.classList.add('show');
 }
 
+/* ================= وضع «زي الكشف الأصلي» ================= */
+var BOOK=[], BIDX=0, BQ=null, BPER=24;
+
+function buildBook(){
+  BOOK=[{kind:'cover'},{kind:'info'}];
+  LISTS.forEach(function(L,li){
+    var parts=Math.max(1,Math.ceil(L.students.length/BPER));
+    for(var p=0;p<parts;p++){
+      BOOK.push({kind:'list',li:li,part:p+1,parts:parts,from:p*BPER,to:Math.min(L.students.length,(p+1)*BPER)});
+    }
+  });
+}
+
+function bookCoverHTML(){
+  var total=0, rows='';
+  LISTS.forEach(function(L){ total+=L.count; });
+  LISTS.forEach(function(L,i){
+    rows += '<button class="cv-row" onclick="bookJumpList(' + i + ')">' +
+      '<span class="cv-nm">' + esc(L.college) + '</span>' +
+      '<span class="cv-g">' + esc(L.grade) + '</span>' +
+      '<span class="cv-h">مدرج ' + esc(L.hall) + '</span>' +
+      '<span class="cv-c">' + L.count + ' طالبة</span></button>';
+  });
+  return '<div class="sheet-in cover">' +
+    '<div class="cv-uni">جامعة اللوتس</div>' +
+    '<h2>كشوف طالبات دورة التربية الوطنية رقم (12)</h2>' +
+    '<p class="cv-sub">من ' + esc(META.from) + ' إلى ' + esc(META.to) + ' • إجمالي ' + total + ' طالبة • ' + LISTS.length + ' كشف</p>' +
+    '<div class="cv-list">' + rows + '</div>' +
+    '<div class="cv-note">اضغطي على أي كلية عشان تفتحي كشفها، أو استخدمي خانة البحث بالأعلى للوصول لصفحة الطالبة.</div>' +
+    '</div>';
+}
+
+function bookInfoHTML(){
+  var src = document.querySelector('#page-instructions .scroll'), html = '';
+  if (src){
+    html = src.innerHTML.replace(/<button class="btn back"[\s\S]*?<\/button>/, '');
+  }
+  return '<div class="sheet-in info">' + html + '</div>';
+}
+
+function bookListHTML(pg){
+  var L = LISTS[pg.li], rows = '';
+  for (var i = pg.from; i < pg.to; i++){
+    var s = L.students[i];
+    rows += '<tr data-si="' + i + '"><td class="sr">' + esc(s.serial) + '</td><td>' + esc(s.code) + '</td>' +
+      '<td class="nm">' + esc(s.name) + '</td><td>' + esc(s.hall) + '</td></tr>';
+  }
+  return '<div class="sheet-in">' +
+    '<div class="sh-head"><div class="sh-title">' + esc(L.college) + '</div>' +
+    '<div class="sh-meta">' + esc(L.grade) + ' • مدرج ' + esc(L.hall) + ' • ' + esc(L.building) + ' • ' + L.count + ' طالبة</div></div>' +
+    '<table class="sh-tbl"><thead><tr><th>المسلسل</th><th>كود الطالبة</th><th>اسم الطالبة</th><th>المدرج</th></tr></thead>' +
+    '<tbody>' + rows + '</tbody></table>' +
+    '<div class="sh-foot"><span>' + esc(L.college) + ' — ' + esc(L.grade) + '</span>' +
+    '<span>صفحة ' + pg.part + ' من ' + pg.parts + '</span>' +
+    '<span>دورة التربية الوطنية (12)</span></div></div>';
+}
+
+function renderBook(){
+  var pg = BOOK[BIDX]; if (!pg) return;
+  var sheet = document.getElementById('bookSheet');
+  sheet.innerHTML = pg.kind === 'cover' ? bookCoverHTML() : (pg.kind === 'info' ? bookInfoHTML() : bookListHTML(pg));
+  document.getElementById('bPos').textContent = 'صفحة ' + (BIDX + 1) + ' من ' + BOOK.length;
+  document.getElementById('bPrev').disabled = (BIDX === 0);
+  document.getElementById('bNext').disabled = (BIDX === BOOK.length - 1);
+  var sc = document.getElementById('bookScroll'); if (sc) sc.scrollTop = 0;
+}
+
+function bookStep(d){
+  if (!BOOK.length) return;
+  BIDX = Math.max(0, Math.min(BOOK.length - 1, BIDX + d));
+  renderBook();
+}
+
+function bookJumpList(li){
+  for (var k = 0; k < BOOK.length; k++){
+    if (BOOK[k].kind === 'list' && BOOK[k].li === li && BOOK[k].part === 1){ BIDX = k; break; }
+  }
+  renderBook();
+}
+
+function openBook(){
+  if (!BOOK.length) buildBook();
+  BIDX = 0; BQ = null;
+  document.getElementById('bHint').innerHTML = '';
+  renderBook();
+  showPage('book');
+}
+
+function bookFindPages(li, si){
+  var want = Math.floor(si / BPER) + 1;
+  for (var k = 0; k < BOOK.length; k++){
+    if (BOOK[k].kind === 'list' && BOOK[k].li === li && BOOK[k].part === want) return k;
+  }
+  return 0;
+}
+
+function bookGotoHit(i){
+  if (!BQ || !BQ.hits.length) return;
+  BQ.pos = Math.max(0, Math.min(BQ.hits.length - 1, i));
+  var h = BQ.hits[BQ.pos], L = LISTS[h.li], s = L.students[h.si];
+  BIDX = bookFindPages(h.li, h.si);
+  renderBook();
+  var hint = document.getElementById('bHint');
+  hint.innerHTML = '<span>نتيجة ' + (BQ.pos + 1) + ' من ' + BQ.hits.length + ': ' + esc(s.name) + ' — ' + esc(s.code) + '</span>' +
+    (BQ.pos > 0 ? '<button class="mini" onclick="bookGotoHit(' + (BQ.pos - 1) + ')">‹ السابقة</button>' : '') +
+    (BQ.pos < BQ.hits.length - 1 ? '<button class="mini" onclick="bookGotoHit(' + (BQ.pos + 1) + ')">التالية ›</button>' : '');
+  var tr = document.querySelector('#bookSheet tr[data-si="' + h.si + '"]');
+  if (tr){
+    tr.classList.add('bhit');
+    var box = document.getElementById('bookScroll');
+    var rt = tr.getBoundingClientRect(), rb = box.getBoundingClientRect();
+    box.scrollTop = box.scrollTop + (rt.top - rb.top) - Math.max(20, (rb.height - rt.height) / 2 - 60);
+  }
+}
+
+function bookSearch(){
+  var q = norm(document.getElementById('bq').value);
+  var hint = document.getElementById('bHint');
+  if (!q) return;
+  var hits = [];
+  LISTS.forEach(function(L, li){
+    L.students.forEach(function(s, si){
+      if (/^[0-9]+$/.test(q)){ if (s.code.indexOf(q) === 0) hits.push({li:li, si:si}); }
+      else if (norm(s.name).indexOf(q) >= 0) hits.push({li:li, si:si});
+    });
+  });
+  if (!hits.length){ BQ = null; hint.innerHTML = '<span>مفيش طالبة بالكود أو الاسم ده في الكشوف.</span>'; return; }
+  BQ = {hits:hits, pos:0};
+  bookGotoHit(0);
+}
+
+function openInBook(code){
+  if (!BOOK.length) buildBook();
+  var li = -1, si = -1;
+  LISTS.forEach(function(L, i){
+    if (li >= 0) return;
+    L.students.forEach(function(s, j){ if (li < 0 && s.code === code){ li = i; si = j; } });
+  });
+  if (li < 0) return;
+  BQ = {hits:[{li:li, si:si}], pos:0};
+  document.getElementById('bq').value = code;
+  showPage('book');
+  bookGotoHit(0);
+}
+
+document.addEventListener('keydown', function(e){
+  var page = document.getElementById('page-book');
+  if (!page || !page.classList.contains('active')) return;
+  if (e.target && e.target.tagName === 'INPUT') return;
+  if (e.key === 'ArrowLeft') bookStep(1);
+  else if (e.key === 'ArrowRight') bookStep(-1);
+});
+
 document.addEventListener('DOMContentLoaded', function(){
   var g = document.getElementById('gate');
   openData().then(function(d){
     DATA = d; LISTS = d.lists; META = d.meta;
+    buildBook();
     $('code').addEventListener('keydown', function(e){ if (e.key === 'Enter') searchCode(); });
     function pickOpen(b){ openList(parseInt(b.getAttribute('data-i'), 10), b.getAttribute('data-code')); }
     document.addEventListener('click', function(e){
